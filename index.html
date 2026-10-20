@@ -1919,6 +1919,90 @@
             </div>
           </div>
 
+          <!-- Project 7: Traffic Flow Simulation in C -->
+          <div class="project-card" data-cat="automotive">
+            <div>
+              <div class="project-meta">
+                <span class="project-category">Embedded C & FSM</span>
+                <span class="pill-tag pill-tag-cyan">Open Source</span>
+              </div>
+              <h3 class="project-title">Traffic Flow Simulation & Anomaly Detector</h3>
+              <p class="project-desc">
+                Deterministic 4-way intersection controller implemented in C99 with real-time anomaly detection (<code>STATE_STUCK</code>, timing bounds) and a circular log buffer.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> Zero dynamic memory allocation, circular buffer fault forensics, and mutual exclusion safety guarantees across directional corridors.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/traffic-flow-simulation-c" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">C99</span>
+              <span class="pill-tag">Finite State Machine</span>
+              <span class="pill-tag">Circular Buffer</span>
+              <span class="pill-tag">Diagnostics</span>
+            </div>
+          </div>
+
+          <!-- Project 8: AI Memory Assistant & Offline Meeting Transcriber -->
+          <div class="project-card" data-cat="ai">
+            <div>
+              <div class="project-meta">
+                <span class="project-category" style="color:#a78bfa;">Personal AI & Android</span>
+                <span class="pill-tag pill-tag-highlight">Offline First</span>
+              </div>
+              <h3 class="project-title">AI Spoken Memory & Meeting Transcriber</h3>
+              <p class="project-desc">
+                Privacy-first Android audio capture service paired with local OpenAI Whisper STT and automated meeting summarizer generating action items and decision logs.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> 100% local-first transcription running on CPU/CUDA GPU with zero cloud leakage, plus Android screen-off foreground audio service.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/ai-voice-meeting-transcriber" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">Android (Kotlin)</span>
+              <span class="pill-tag">OpenAI Whisper</span>
+              <span class="pill-tag">Python</span>
+              <span class="pill-tag">Privacy-First</span>
+            </div>
+          </div>
+
+          <!-- Project 9: LSB Image Steganography in C -->
+          <div class="project-card" data-cat="security">
+            <div>
+              <div class="project-meta">
+                <span class="project-category" style="color:#38bdf8;">Information Security</span>
+                <span class="pill-tag">Bitwise C</span>
+              </div>
+              <h3 class="project-title">LSB Image Steganography Engine</h3>
+              <p class="project-desc">
+                Bit-level security engine in C embedding secret files and payloads into 24-bit TrueColor BMP pixel bytes with zero perceptible visual distortion and signature validation.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> 54-byte BMP header preservation, <code>#*</code> magic signature verification, and lossless extraction of arbitrary secret payloads.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/lsb-image-steganography-c" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">Embedded C</span>
+              <span class="pill-tag">Bitwise Manipulation</span>
+              <span class="pill-tag">BMP 24-Bit</span>
+              <span class="pill-tag">Cryptography</span>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -2637,7 +2721,78 @@
         };
       }
 
-      // 13. FALLBACK SYNTHESIZER
+      // 13. TRAFFIC FLOW SIMULATION (C99)
+      if (has('traffic', 'intersection', 'traffic light', 'fsm simulation')) {
+        return {
+          text: `**Traffic Flow Simulation & Anomaly Detector in C**\n\n` +
+                `An open-source embedded systems project developed by Amit:\n\n` +
+                `• **Architecture:** Deterministic Finite State Machine (FSM) controlling a 4-way intersection (North, East, South, West) across Green (30t), Yellow (10t), and Red (5t) states.\n` +
+                `• **Real-Time Anomaly Detection:** Continuous diagnostic monitoring detecting \`STATE_STUCK\` (>40 ticks), \`STATE_DURATION_EXCEEDED\`, and \`UNEXPECTED_TRANSITION\` faults.\n` +
+                `• **Embedded Circular Buffer:** Implements a fixed-size 100-entry circular buffer recording transition timestamps and error diagnostics with zero dynamic memory allocation (\`malloc\` free).\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/traffic-flow-simulation-c](https://github.com/CALL-AMMU/traffic-flow-simulation-c)`,
+          suggestions: [
+            'Tell me about your AI Voice Recorder project',
+            'Tell me about LSB Image Steganography',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 14. PERSONAL AI MEMORY ASSISTANT & OFFLINE MEETING TRANSCRIBER
+      if (has('voice recorder', 'transcriber', 'transcription', 'whisper', 'meeting', 'audio capture', 'memory assistant')) {
+        return {
+          text: `**Personal AI Memory Assistant & Offline Meeting Transcriber**\n\n` +
+                `An end-to-end, privacy-first spoken memory and meeting intelligence platform:\n\n` +
+                `• **Android Foreground Audio Service:** Background audio recording with persistent notifications, screen-off capture, and periodic audio chunking.\n` +
+                `• **100% Local OpenAI Whisper STT:** Completely offline speech-to-text pipeline running on local CPU multithreading or NVIDIA CUDA GPU acceleration with zero cloud data transmission.\n` +
+                `• **Meeting Minutes & Action Logger:** Automatically extracts key discussion points, critical decisions, and assigned tasks into structured Markdown reports.\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/ai-voice-meeting-transcriber](https://github.com/CALL-AMMU/ai-voice-meeting-transcriber)`,
+          suggestions: [
+            'Tell me about the Traffic Flow Simulation project',
+            'Tell me about LSB Image Steganography',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 15. LSB IMAGE STEGANOGRAPHY IN C
+      if (has('steganography', 'stego', 'lsb', 'bmp', 'hide data', 'image stego')) {
+        return {
+          text: `**LSB Image Steganography Engine in C**\n\n` +
+                `A bit-level information security and steganography tool written in pure C99:\n\n` +
+                `• **Bit-Level LSB Embedding:** Embeds arbitrary secret files into the least significant bits of 24-bit TrueColor uncompressed BMP image pixel channels with zero visual distortion (<0.4% color shift).\n` +
+                `• **Format Protocol:** Preserves the 54-byte BMP header intact, embeds a \`#*\` magic verification signature, file extension, and 32-bit payload size.\n` +
+                `• **Lossless Decoding:** Complete extraction pipeline with verification of integrity and signature matching.\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/lsb-image-steganography-c](https://github.com/CALL-AMMU/lsb-image-steganography-c)`,
+          suggestions: [
+            'Tell me about the Traffic Flow Simulation project',
+            'Tell me about your AI Voice Recorder project',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 16. OTHER / GITHUB PROJECTS OVERVIEW
+      if (has('other project', 'other projects', 'more project', 'more projects', 'github repo', 'github repos', 'open source', 'portfolio project')) {
+        return {
+          text: `**Amit's Featured GitHub Repositories**\n\n` +
+                `Here are Amit's open-source repositories available on GitHub ([github.com/CALL-AMMU](https://github.com/CALL-AMMU)):\n\n` +
+                `1. 🚦 **[Traffic Flow Simulation in C](https://github.com/CALL-AMMU/traffic-flow-simulation-c):** Deterministic 4-way intersection FSM with anomaly detection & circular buffer logging.\n` +
+                `2. 🎙️ **[AI Voice & Meeting Transcriber](https://github.com/CALL-AMMU/ai-voice-meeting-transcriber):** Privacy-first Android foreground service + offline OpenAI Whisper STT & MoM summarizer.\n` +
+                `3. 🔐 **[LSB Image Steganography in C](https://github.com/CALL-AMMU/lsb-image-steganography-c):** Bit-level C steganography engine for 24-bit TrueColor BMP files.\n` +
+                `4. 💻 **[Interactive Portfolio & AI Agent](https://github.com/CALL-AMMU/portfolio):** Live portfolio website with built-in AI conversational assistant.\n` +
+                `5. 📺 **[ESP32 & 3.5" TFT LCD Project](https://github.com/CALL-AMMU/Esp32-and-3.5-TFT-LCD-Shield-Project):** 480x320 color display driver with touch controls.\n` +
+                `6. 🌡️ **[MQTT Temperature Monitoring](https://github.com/CALL-AMMU/mqtt-temperature-monitoring):** IoT sensor acquisition and cloud telemetry.`,
+          suggestions: [
+            'Tell me about the Traffic Flow Simulation project',
+            'Tell me about your AI Voice Recorder project',
+            'Tell me about LSB Image Steganography',
+            'Download Resume & Contact Info'
+          ]
+        };
+      }
+
+      // 17. FALLBACK SYNTHESIZER
       return {
         text: `Thanks for asking! While I don't have an exact script for that specific phrase, Amit specializes in **Safety-Critical Embedded Systems, Avionics (Teledyne ECP), Embedded Linux (Yocto), FreeRTOS, Dual-Bank Failover, and Fleet Telematics**.\n\n` +
               `Would you like to explore any of these specific areas?`,
