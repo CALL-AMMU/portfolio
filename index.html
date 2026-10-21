@@ -2003,6 +2003,146 @@
             </div>
           </div>
 
+          <!-- Project 10: Avionics Dual-Bank Partition Failover -->
+          <div class="project-card" data-cat="avionics">
+            <div>
+              <div class="project-meta">
+                <span class="project-category">Aerospace & Avionics</span>
+                <span class="pill-tag pill-tag-highlight">DO-178C DAL-B</span>
+              </div>
+              <h3 class="project-title">Avionics Dual-Bank Partition Failover Engine</h3>
+              <p class="project-desc">
+                Production-grade C++14/17 partition manager FSM governing <code>/work</code>, <code>/stby</code>, and <code>/factory</code> banks across 18 subsystems with standalone RFC 1321 MD5 integrity verification.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> 100% fail-safe automated rollback preventing boot-loop bricking during in-flight power dropouts with sub-15ms parsing latency.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/avionics-dual-bank-partition-failover" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">C++14/17</span>
+              <span class="pill-tag">RFC 1321 MD5</span>
+              <span class="pill-tag">Dual-Bank (A/B)</span>
+              <span class="pill-tag">FSM Recovery</span>
+            </div>
+          </div>
+
+          <!-- Project 11: Automotive CAN J1939 Telematics FreeRTOS -->
+          <div class="project-card" data-cat="automotive">
+            <div>
+              <div class="project-meta">
+                <span class="project-category">Automotive Telematics</span>
+                <span class="pill-tag pill-tag-cyan">SAE J1939</span>
+              </div>
+              <h3 class="project-title">CAN J1939 Telematics Stack & FreeRTOS Dispatcher</h3>
+              <p class="project-desc">
+                Deterministic C99 telematics engine parsing 29-bit CAN IDs, PGNs (EEC1, Cruise/Wheel Speed, Temperatures, DM1 Active DTCs) and dispatching JSON over FreeRTOS queues.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> Priority bitfield unpacking, sub-200ms cloud MQTT latency, and thread-safe circular RTOS message queue pipeline.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/automotive-can-j1939-telematics-freertos" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">C99</span>
+              <span class="pill-tag">SAE J1939</span>
+              <span class="pill-tag">FreeRTOS</span>
+              <span class="pill-tag">MQTT IoT</span>
+            </div>
+          </div>
+
+          <!-- Project 12: Linux Kernel Char Driver Ring Buffer -->
+          <div class="project-card" data-cat="avionics">
+            <div>
+              <div class="project-meta">
+                <span class="project-category" style="color:#38bdf8;">Embedded Linux Kernel</span>
+                <span class="pill-tag">Kernel 5.x/6.x</span>
+              </div>
+              <h3 class="project-title">High-Throughput Linux Kernel Char Driver & Ring Buffer</h3>
+              <p class="project-desc">
+                Out-of-tree Linux character device driver (<code>/dev/avionics_ringbuf</code>) featuring wait queues, mutex concurrency, non-blocking I/O (<code>O_NONBLOCK</code>), poll/select, and IOCTL telemetry.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> Zero-reallocation circular memory architecture eliminating kernel fragmentation for high-rate avionics radar/sensor data acquisition.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/linux-kernel-char-driver-ringbuffer" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">Linux Kernel C</span>
+              <span class="pill-tag">cdev / IOCTL</span>
+              <span class="pill-tag">Wait Queues</span>
+              <span class="pill-tag">poll() / epoll()</span>
+            </div>
+          </div>
+
+          <!-- Project 13: ARINC 429 Avionics Protocol Analyzer -->
+          <div class="project-card" data-cat="avionics">
+            <div>
+              <div class="project-meta">
+                <span class="project-category">Avionics Protocols</span>
+                <span class="pill-tag pill-tag-highlight">ARINC 429-16</span>
+              </div>
+              <h3 class="project-title">ARINC 429 Avionics Protocol Analyzer & Telemetry Engine</h3>
+              <p class="project-desc">
+                Hardware-accurate C99 engine encoding and decoding 32-bit ARINC 429 words (BNR/BCD), bit-reversed octal labels (Altitude, Airspeed, Heading, Pitch/Roll), SSM matrix, and odd parity auditing.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> Wire-level bit ordering reversal, EMI fault injection testing, and zero dynamic memory footprint suitable for DO-178C Level A/B certification.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/arinc429-avionics-protocol-analyzer" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">C99</span>
+              <span class="pill-tag">ARINC 429</span>
+              <span class="pill-tag">BNR / BCD</span>
+              <span class="pill-tag">Flight Telemetry</span>
+            </div>
+          </div>
+
+          <!-- Project 14: Embedded Fail-Safe OTA Bootloader -->
+          <div class="project-card" data-cat="automotive">
+            <div>
+              <div class="project-meta">
+                <span class="project-category" style="color:#10b981;">Safety-Critical Firmware</span>
+                <span class="pill-tag">ISO 26262 ASIL-D</span>
+              </div>
+              <h3 class="project-title">Fail-Safe Dual-Bank OTA Bootloader with Watchdog Rollback</h3>
+              <p class="project-desc">
+                Dual-bank ping-pong bootloader for ARM Cortex-M with IEEE 802.3 CRC-32 image verification, anti-brick watchdog trial supervisor, and vector table (VTOR) relocation.
+              </p>
+              <div class="project-highlight-box">
+                <strong>Key Innovation:</strong> Automated fallback to golden bank upon 3 unconfirmed crash resets, paired with an automated Python firmware packaging tool.
+              </div>
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://github.com/CALL-AMMU/embedded-failsafe-ota-bootloader" target="_blank" style="color: var(--accent-pink); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="tag-cloud">
+              <span class="pill-tag">ARM Cortex-M</span>
+              <span class="pill-tag">Dual-Bank OTA</span>
+              <span class="pill-tag">CRC-32 Hardware</span>
+              <span class="pill-tag">Watchdog Rollback</span>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -2772,21 +2912,97 @@
         };
       }
 
-      // 16. OTHER / GITHUB PROJECTS OVERVIEW
+      // 16. ARINC 429 AVIONICS PROTOCOL ANALYZER
+      if (has('arinc', '429', 'arinc 429', 'avionics protocol', 'flight telemetry', 'bnr', 'bcd', 'ssm')) {
+        return {
+          text: `**ARINC 429 Avionics Protocol Analyzer & Telemetry Engine**\n\n` +
+                `A hardware-accurate C99 avionics bus engine developed by Amit conforming to **ARINC Specification 429-16**:\n\n` +
+                `• **32-Bit Frame Architecture:** Decodes 8-bit bit-reversed octal labels, 2-bit SDI, 19-bit BNR two's complement payload, 2-bit Sign/Status Matrix (SSM), and 32nd odd parity bit.\n` +
+                `• **Flight Telemetry Support:** Implements high-resolution decoders for Pressure Altitude (Label 0203), True Airspeed (Label 0210), Magnetic Heading (Label 0320), Pitch/Roll Angles (Labels 0324/0325), and Vertical Speed (Label 0365).\n` +
+                `• **Fault Injection & Safety:** Validates bit-level parity verification, EMI bus line noise rejection, and sensor failure warning flags without dynamic memory allocation (\`malloc\` free for DO-178C Level A/B compliance).\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/arinc429-avionics-protocol-analyzer](https://github.com/CALL-AMMU/arinc429-avionics-protocol-analyzer)`,
+          suggestions: [
+            'Tell me about the Linux Kernel Char Driver project',
+            'Tell me about the Fail-Safe Dual-Bank OTA Bootloader',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 17. LINUX KERNEL CHAR DRIVER & RING BUFFER
+      if (has('kernel driver', 'char driver', 'ring buffer', 'ringbuffer', 'ioctl', 'cdev', 'wait queue', 'epoll')) {
+        return {
+          text: `**Linux Kernel Character Device Driver & Circular Ring Buffer**\n\n` +
+                `A production-grade Linux Kernel 5.x/6.x character device driver (\`/dev/avionics_ringbuf\`) engineered by Amit for high-throughput avionics sensor telemetry:\n\n` +
+                `• **Core Driver Subsystem:** Implements dynamic major/minor allocation via \`alloc_chrdev_region()\` and dynamic sysfs class creation for automated \`udev\` device node generation.\n` +
+                `• **Concurrency & Sleep Architecture:** Powered by Linux \`wait_queue_head_t\` and granular mutex locking for interruptible sleep/wakeup across concurrent producers and consumers.\n` +
+                `• **Non-Blocking & Multiplexed I/O:** Fully respects \`O_NONBLOCK\` returning \`-EAGAIN\` and integrates \`poll()\` / \`select()\` / \`epoll()\` event-driven notifications.\n` +
+                `• **IOCTL Diagnostics:** Exposes \`AVIONICS_IOC_RESET\` and \`AVIONICS_IOC_GET_STATS\` telemetry counters.\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/linux-kernel-char-driver-ringbuffer](https://github.com/CALL-AMMU/linux-kernel-char-driver-ringbuffer)`,
+          suggestions: [
+            'Tell me about the ARINC 429 Protocol Analyzer',
+            'Tell me about the Fail-Safe Dual-Bank OTA Bootloader',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 18. FAIL-SAFE DUAL-BANK OTA BOOTLOADER
+      if (has('ota bootloader', 'bootloader', 'watchdog rollback', 'anti-brick', 'vtor', 'dual-slot', 'dual slot')) {
+        return {
+          text: `**Fail-Safe Dual-Bank OTA Bootloader with Watchdog Rollback**\n\n` +
+                `A zero-risk OTA bootloader engineered for ARM Cortex-M microcontrollers (STM32, NXP S32K, TI TMS570) compliant with ISO 26262 ASIL-D and DO-178C:\n\n` +
+                `• **Flash Memory Slicing:** Manages Bootloader (32KB), Slot A Primary (224KB), Slot B Secondary (224KB), and Non-Volatile Boot Control Block (32KB).\n` +
+                `• **Anti-Brick Watchdog Supervisor:** Staged firmware boots in \`BOOT_STATE_TRIAL\`. If the application hard-faults or crashes before calling \`ota_confirm_boot()\`, a hardware watchdog reset counter tracks retries. Exceeding 3 failed boots automatically initiates an immediate rollback to the alternate bank!\n` +
+                `• **Integrity Verification:** Pre-flash and boot-time IEEE 802.3 CRC-32 validation across header and payload.\n` +
+                `• **ARM Cortex-M Jump:** Re-locates \`SCB->VTOR\`, resets MSP, and executes clean context transition.\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/embedded-failsafe-ota-bootloader](https://github.com/CALL-AMMU/embedded-failsafe-ota-bootloader)`,
+          suggestions: [
+            'Tell me about the CAN J1939 Telematics FreeRTOS project',
+            'Tell me about the ARINC 429 Protocol Analyzer',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 19. CAN J1939 TELEMATICS & FREERTOS
+      if (has('j1939', 'can j1939', 'telematics stack', 'pgn', 'dtc', 'dm1')) {
+        return {
+          text: `**Automotive CAN J1939 Telematics Stack & FreeRTOS Dispatcher**\n\n` +
+                `An automotive-grade C99 telematics engine designed for commercial electric fleets:\n\n` +
+                `• **29-Bit CAN Parsing:** Unpacks SAE J1939 priority, Parameter Group Numbers (PGNs), and source addresses.\n` +
+                `• **Supported PGNs:** Electronic Engine Controller 1 (PGN 61444 - RPM & Torque), Cruise/Wheel Speed (PGN 65265), Ambient Temperatures (PGN 65262), and Active Diagnostic Trouble Codes (DM1 PGN 65226 with SPN/FMI/OC decode).\n` +
+                `• **FreeRTOS Dispatch Pipeline:** High-speed ISR queues CAN frames into a thread-safe circular buffer, dispatched via an RTOS task to an MQTT telemetry stream in <200ms.\n\n` +
+                `👉 **GitHub Repository:** [github.com/CALL-AMMU/automotive-can-j1939-telematics-freertos](https://github.com/CALL-AMMU/automotive-can-j1939-telematics-freertos)`,
+          suggestions: [
+            'Tell me about the Fail-Safe Dual-Bank OTA Bootloader',
+            'Tell me about the ARINC 429 Protocol Analyzer',
+            'What other projects do you have on GitHub?'
+          ]
+        };
+      }
+
+      // 20. OTHER / GITHUB PROJECTS OVERVIEW
       if (has('other project', 'other projects', 'more project', 'more projects', 'github repo', 'github repos', 'open source', 'portfolio project')) {
         return {
-          text: `**Amit's Featured GitHub Repositories**\n\n` +
-                `Here are Amit's open-source repositories available on GitHub ([github.com/CALL-AMMU](https://github.com/CALL-AMMU)):\n\n` +
-                `1. 🚦 **[Traffic Flow Simulation in C](https://github.com/CALL-AMMU/traffic-flow-simulation-c):** Deterministic 4-way intersection FSM with anomaly detection & circular buffer logging.\n` +
-                `2. 🎙️ **[AI Voice & Meeting Transcriber](https://github.com/CALL-AMMU/ai-voice-meeting-transcriber):** Privacy-first Android foreground service + offline OpenAI Whisper STT & MoM summarizer.\n` +
-                `3. 🔐 **[LSB Image Steganography in C](https://github.com/CALL-AMMU/lsb-image-steganography-c):** Bit-level C steganography engine for 24-bit TrueColor BMP files.\n` +
-                `4. 💻 **[Interactive Portfolio & AI Agent](https://github.com/CALL-AMMU/portfolio):** Live portfolio website with built-in AI conversational assistant.\n` +
-                `5. 📺 **[ESP32 & 3.5" TFT LCD Project](https://github.com/CALL-AMMU/Esp32-and-3.5-TFT-LCD-Shield-Project):** 480x320 color display driver with touch controls.\n` +
-                `6. 🌡️ **[MQTT Temperature Monitoring](https://github.com/CALL-AMMU/mqtt-temperature-monitoring):** IoT sensor acquisition and cloud telemetry.`,
+          text: `**Amit's Flagship Open-Source GitHub Repositories**\n\n` +
+                `Explore Amit's specialized repositories on GitHub ([github.com/CALL-AMMU](https://github.com/CALL-AMMU)):\n\n` +
+                `✈️ **Avionics & Flight Software:**\n` +
+                `1. 🛰️ **[Avionics Dual-Bank Partition Failover](https://github.com/CALL-AMMU/avionics-dual-bank-partition-failover):** C++14/17 partition manager FSM governing /work, /stby, /factory across 18 subsystems with RFC 1321 MD5.\n` +
+                `2. ✈️ **[ARINC 429 Protocol Analyzer](https://github.com/CALL-AMMU/arinc429-avionics-protocol-analyzer):** ARINC 429-16 32-bit BNR/BCD telemetry decoder and fault injection testbench.\n` +
+                `3. 🐧 **[Linux Kernel Char Driver & Ring Buffer](https://github.com/CALL-AMMU/linux-kernel-char-driver-ringbuffer):** Kernel 5.x/6.x character driver with wait queues, non-blocking I/O, poll(), and IOCTL.\n\n` +
+                `🚗 **Automotive & Safety-Critical Embedded:**\n` +
+                `4. 🔄 **[Fail-Safe Dual-Bank OTA Bootloader](https://github.com/CALL-AMMU/embedded-failsafe-ota-bootloader):** Anti-brick ARM Cortex-M bootloader with CRC-32 and watchdog rollback.\n` +
+                `5. 🚌 **[CAN J1939 Telematics & FreeRTOS](https://github.com/CALL-AMMU/automotive-can-j1939-telematics-freertos):** SAE J1939 29-bit CAN parser, DM1 DTC engine, and RTOS queue dispatcher.\n` +
+                `6. 🚦 **[Traffic Flow Simulation in C](https://github.com/CALL-AMMU/traffic-flow-simulation-c):** Deterministic 4-way intersection FSM with anomaly detection & circular buffer.\n\n` +
+                `🤖 **AI & Security:**\n` +
+                `7. 🎙️ **[AI Voice & Meeting Transcriber](https://github.com/CALL-AMMU/ai-voice-meeting-transcriber):** Android foreground service + local offline Whisper STT.\n` +
+                `8. 🔐 **[LSB Image Steganography in C](https://github.com/CALL-AMMU/lsb-image-steganography-c):** Bit-level C steganography engine for 24-bit TrueColor BMP files.\n` +
+                `9. 💻 **[Interactive Portfolio & AI Agent](https://github.com/CALL-AMMU/portfolio):** Live portfolio website with built-in AI conversational assistant.`,
           suggestions: [
-            'Tell me about the Traffic Flow Simulation project',
-            'Tell me about your AI Voice Recorder project',
-            'Tell me about LSB Image Steganography',
+            'Tell me about the ARINC 429 Protocol Analyzer',
+            'Tell me about the Fail-Safe Dual-Bank OTA Bootloader',
+            'Tell me about the Linux Kernel Char Driver project',
             'Download Resume & Contact Info'
           ]
         };
