@@ -70,6 +70,16 @@ Results-driven Embedded Software Engineer with 3+ years of hands-on experience a
 
 ---
 
+## KEY ACHIEVEMENTS & PRODUCTION METRICS
+- **100% Fail-Safe Flash Recovery:** Engineered automated dual-bank (A/B) partition fallback with MD5 digest verification, eliminating 100% of corrupt-state boot-loops during in-flight power dropouts on Teledyne ECP avionics.
+- **99.99% Configuration Availability:** Delivered ultra-reliable configuration daemon architecture across 18 distributed avionics subsystems, cutting system boot-time parsing latency by 35%.
+- **500+ Electric Bus Fleets Deployed:** Developed real-time telematics firmware running on STM32 microcontrollers across municipal electric buses (Olectra, Switch Mobility, Ashok Leyland) with 99.5% operational telematics availability.
+- **100% Remote OTA Recovery Rate:** Designed custom dual-stage bootloader with CRC integrity checking and automated rollback over network/UART, resulting in zero bricked ECUs across remote fleet rollouts.
+- **40% Defect Remediation Reduction:** Architected autonomous 9-phase Multi-Agent AI engineering framework, cutting software defect resolution cycles by 40% and accelerating DO-178C traceability audits by 60%.
+- **Sub-200ms Telematics Dispatch:** Implemented FreeRTOS queue pipelines streaming vehicle CAN metrics, BMS battery states, and passenger route ETA updates in <200ms with <10ms edge sensor response.
+
+---
+
 ## EDUCATION
 - **B.E. Computer Science & Engineering**  
   Visvesvaraya Technological University (VTU)  
