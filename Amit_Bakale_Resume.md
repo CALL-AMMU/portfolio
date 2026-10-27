@@ -65,19 +65,15 @@ Results-driven Embedded Software Engineer with 3+ years of hands-on experience a
 
 ### **EMERTXE – INSTITUTES FOR ADVANCED EMBEDDED SYSTEMS** | Bangalore, Karnataka
 *Certified Embedded Professional (ECEP) – Embedded Systems Engineer | Jun 2023 – Jul 2024*
-- **Automotive Car Black Box (Event Data Recorder – EDR):** Developed firmware in Embedded C on PIC18F microcontroller to log driving telemetry (engine speed, gear, collision alerts) to I2C EEPROM; interfaced RTC (DS1307), CLCD display, and UART serial dashboard with password-protected forensics.
-- **Linux Internals & Custom Minishell (Process & IPC):** Built a custom Linux command-line interpreter in C implementing process creation (fork, execvp), job control (&, signals SIGINT/SIGTSTP), I/O redirection, and IPC mechanisms (pipes, FIFOs, POSIX message queues, shared memory).
-- **LSB Image Steganography Engine:** Engineered bit-level data hiding algorithm in C99 embedding encrypted secret payloads into 24-bit TrueColor BMP images with `#*` signature verification, 54-byte header preservation, and zero perceptible distortion.
+- **Key Practical Projects:** Automotive Car Black Box (PIC18F, I2C EEPROM, RTC DS1307, CLCD, UART serial telemetry), Linux Minishell & POSIX IPC (fork/execvp, pipes, message queues, signals), and LSB Image Steganography Engine (C99, 24-bit BMP).
+- **Core Technical Focus:** Embedded Linux system architecture, POSIX system calls, hardware peripheral interfacing (I2C, SPI, UART), GDB/Valgrind debugging, and data structures & algorithms in C.
 
 ---
 
-## EDUCATION & CERTIFICATIONS
+## EDUCATION
 - **B.E. Computer Science & Engineering**  
   Visvesvaraya Technological University (VTU)  
   *KLE College of Engineering & Technology, Chikodi | 2019 – 2023*
-- **Certified Embedded Professional (ECEP)**  
-  EMERTXE – Institutes for Advanced Embedded Systems  
-  *Jun 2023 – Jul 2024 | Embedded Linux, firmware, networking, hardware debugging*
 
 ---
 
