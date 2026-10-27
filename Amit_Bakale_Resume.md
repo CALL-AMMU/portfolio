@@ -12,7 +12,7 @@
 ---
 
 ## PROFESSIONAL SUMMARY
-Results-driven Embedded Software Engineer with 3+ years of experience delivering safety-critical software for Aerospace/Avionics (Teledyne Controls ECP) and Commercial Automotive IoT/Telematics. Specialized in Embedded C (C99/C11), modern C++ (C++14/17), Embedded Linux (Yocto), FreeRTOS, and Multi-Agent AI Frameworks. Proven track record achieving 100% fail-safe dual-bank (A/B) flash recovery, zero-brick OTA bootloaders across 500+ commercial electric buses, and 99.99% system availability. Skilled in ARINC 429/717, CAN/J1939, low-latency IPC/RabbitMQ messaging, OpenSSL/PKI security, and automated DO-178C verification.
+Results-driven Embedded Software Engineer with 3 years of experience delivering safety-critical software for Aerospace/Avionics (Teledyne Controls ECP) and Commercial Automotive IoT/Telematics. Specialized in Embedded C (C99/C11), modern C++ (C++14/17), Embedded Linux (Yocto), FreeRTOS, and Multi-Agent AI Frameworks. Proven track record achieving 100% fail-safe dual-bank (A/B) flash recovery, zero-brick OTA bootloaders across 500+ commercial electric buses, and 99.99% system availability. Skilled in ARINC 429/717, CAN/J1939, low-latency IPC/RabbitMQ messaging, OpenSSL/PKI security, and automated DO-178C verification.
 
 ---
 
