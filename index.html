@@ -1755,6 +1755,52 @@
             </div>
           </div>
 
+          <!-- Job 3: Emertxe - Institutes for Advanced Embedded Systems -->
+          <div class="timeline-item">
+            <div class="timeline-node" style="border-color: var(--accent-cyan);"></div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Certified Embedded Systems Engineer (ECEP Trainee)</h3>
+                  <div class="exp-company">EMERTXE – Institutes for Advanced Embedded Systems | Bangalore, Karnataka</div>
+                </div>
+                <span class="exp-badge exp-badge-cyan">Jun 2023 – Jul 2024</span>
+              </div>
+
+              <div style="margin-bottom: 14px;">
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 4px;">
+                  Embedded Linux, Automotive Microcontrollers, POSIX IPC & Cryptography
+                </h4>
+                <p style="font-size: 0.8rem; color: #38bdf8; font-family: var(--font-mono);">
+                  PIC18F • Embedded C • Linux Internals • System Calls • I2C / UART • Steganography
+                </p>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Automotive Car Black Box (Event Data Recorder – EDR):</strong> Developed Embedded C firmware on PIC18F microcontroller logging real-time driving telemetry (engine speed, gear, collision alerts) to external I2C EEPROM; interfaced RTC (DS1307), CLCD display, and UART serial telemetry dashboard with password-protected forensics access.
+                </li>
+                <li>
+                  <strong>Linux Internals & Custom Minishell (Process & IPC):</strong> Built a custom Linux command-line interpreter in C implementing process creation (<code>fork</code>, <code>execvp</code>), job control (background/foreground execution, signals <code>SIGINT</code>/<code>SIGTSTP</code>), I/O redirection, and IPC mechanisms (pipes, FIFOs, POSIX message queues, shared memory).
+                </li>
+                <li>
+                  <strong>LSB Image Steganography Engine:</strong> Engineered bit-level data hiding algorithm in C99 embedding encrypted secret payloads into 24-bit TrueColor BMP images with <code>#*</code> signature verification, 54-byte header preservation, and zero perceptible distortion.
+                </li>
+              </ul>
+
+              <div class="tag-cloud">
+                <span class="pill-tag pill-tag-cyan">Embedded Linux</span>
+                <span class="pill-tag">Embedded C</span>
+                <span class="pill-tag">PIC18F</span>
+                <span class="pill-tag">I2C / EEPROM</span>
+                <span class="pill-tag">RTC DS1307</span>
+                <span class="pill-tag">POSIX IPC</span>
+                <span class="pill-tag">Process Management</span>
+                <span class="pill-tag">Cryptography</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -2819,6 +2865,23 @@
             'Tell me about your Teledyne ECP avionics work',
             'What is your experience with Yocto and Embedded Linux?',
             'What is your notice period, CTC, and relocation preference?'
+          ]
+        };
+      }
+
+      // 10B. EMERTXE CERTIFIED EMBEDDED PROFESSIONAL (ECEP)
+      if (has('emertxe', 'ecep', 'car black box', 'minishell')) {
+        return {
+          text: `**Certified Embedded Professional (ECEP) – Emertxe Technologies**\n\n` +
+                `At Emertxe – Institutes for Advanced Embedded Systems (Jun 2023 – Jul 2024), Amit completed rigorous industrial embedded systems engineering training and real-time project development:\n\n` +
+                `• **Automotive Car Black Box (EDR):** Designed Embedded C firmware on PIC18F microcontrollers to capture and log vehicle telemetry (engine speed, gear, collision alerts) into I2C EEPROM, paired with RTC DS1307, CLCD, and UART PC forensics reporting.\n` +
+                `• **Linux Internals & Custom Minishell:** Built a custom Linux command-line interpreter in C implementing process creation (\`fork\`, \`execvp\`), job control, signals (\`SIGINT\`/\`SIGTSTP\`), I/O redirection, and IPC (pipes, FIFOs, POSIX message queues, shared memory).\n` +
+                `• **LSB Image Steganography Engine:** Engineered bit-level data hiding in C99 embedding encrypted payloads into 24-bit TrueColor BMP images with \`#*\` signature validation.\n` +
+                `• **Foundational Rigor:** Deep hands-on mastering of Linux system calls, POSIX multithreading, gdb debugging, and hardware peripheral interfacing.`,
+          suggestions: [
+            'Tell me about your Teledyne ECP avionics work',
+            'Tell me about the EV bus fleet telematics project',
+            'Download Resume & Contact Info'
           ]
         };
       }

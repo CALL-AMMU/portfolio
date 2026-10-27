@@ -63,6 +63,14 @@ Results-driven Embedded Software Engineer with 3+ years of hands-on experience a
 
 ---
 
+### **EMERTXE – INSTITUTES FOR ADVANCED EMBEDDED SYSTEMS** | Bangalore, Karnataka
+*Certified Embedded Professional (ECEP) – Embedded Systems Engineer | Jun 2023 – Jul 2024*
+- **Automotive Car Black Box (Event Data Recorder – EDR):** Developed firmware in Embedded C on PIC18F microcontroller to log driving telemetry (engine speed, gear, collision alerts) to I2C EEPROM; interfaced RTC (DS1307), CLCD display, and UART serial dashboard with password-protected forensics.
+- **Linux Internals & Custom Minishell (Process & IPC):** Built a custom Linux command-line interpreter in C implementing process creation (fork, execvp), job control (&, signals SIGINT/SIGTSTP), I/O redirection, and IPC mechanisms (pipes, FIFOs, POSIX message queues, shared memory).
+- **LSB Image Steganography Engine:** Engineered bit-level data hiding algorithm in C99 embedding encrypted secret payloads into 24-bit TrueColor BMP images with `#*` signature verification, 54-byte header preservation, and zero perceptible distortion.
+
+---
+
 ## EDUCATION & CERTIFICATIONS
 - **B.E. Computer Science & Engineering**  
   Visvesvaraya Technological University (VTU)  
@@ -70,14 +78,6 @@ Results-driven Embedded Software Engineer with 3+ years of hands-on experience a
 - **Certified Embedded Professional (ECEP)**  
   EMERTXE – Institutes for Advanced Embedded Systems  
   *Jun 2023 – Jul 2024 | Embedded Linux, firmware, networking, hardware debugging*
-
----
-
-## KEY ACCOMPLISHMENTS & CORE COMPETENCIES
-- **Safety-Critical Avionics & Edge Platforms:** Architected Teledyne Controls ECP configuration daemons across 18 subsystems, engineered dual-bank fail-safe partitioning with 100% recovery, and automated DO-178C-aligned traceability matrices.
-- **Automotive & Commercial Telematics:** Designed custom dual-stage bootloaders with 100% OTA recovery, integrated vehicle CAN bus & multi-sensor telemetry across 500+ smart-city buses (OLECTRA, SWITCH, ASHOK LEYLAND), and developed FreeRTOS displays.
-- **Enterprise Edge Security & Cryptography:** Architected multi-trust EAP-TLS authentication for Electronic Flight Bags (EFBs), enforced OpenSSL X.509/CRL validation, and deployed containerized Docker edge workflows on Yocto Linux with 99.9% uptime.
-- **Modern AI-Driven Systems Engineering:** Pioneered a 9-phase multi-agent autonomous engineering framework, achieving a 40% reduction in Jira static analysis defects and accelerating DO-178C verification velocity by 45%.
 
 ---
 
