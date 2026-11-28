@@ -3,18 +3,18 @@ echo ===================================================
 echo   Syncing Portfolio & AI Chatbot to GitHub Pages
 echo ===================================================
 echo.
-cd /d "d:\Natrinai_Technology\My_Container\Prime_Natrinai_resume"
+cd /d "d:\MY_Company_Experience\Natrinai_technology\My_Container\My_Job_AI_Agent\Natrinai_Technology\Natrinai_resume"
 
 echo Checking Git status...
 git status
 echo.
 
-echo Adding all updated files (index.html, README.md, Resume PDF)...
-git add .
+echo Adding updated portfolio files...
+git add index.html README.md Amit_Bakale_Resume.md Amit_Bakale_Resume.pdf Amit_Bakale_Resume.docx Amit_Bakale_Cover_Letter.pdf Amit_Bakale_Cover_Letter.docx .gitignore
 echo.
 
 echo Committing changes...
-git commit -m "feat: update portfolio with Amit AI Agent chatbot, verified 2-page resume, and comprehensive README"
+git commit -m "chore: sync updated BGV-accurate resume, portfolio, and AI chatbot"
 echo.
 
 echo Pushing to GitHub (https://github.com/CALL-AMMU/portfolio)...
